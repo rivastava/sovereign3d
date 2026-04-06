@@ -1,0 +1,24 @@
+{
+  "name": "sovereign3d",
+  "private": true,
+  "version": "0.1.0",
+  "description": "WebGPU-first real-time rendering workspace for glass, transparency, and visual benchmark tooling.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=10.0.0"
+  },
+  "packageManager": "pnpm@10.0.0",
+  "scripts": {
+    "dev:compare": "pnpm --filter @sovereign3d/compare-studio dev",
+    "build:compare": "pnpm --filter @sovereign3d/compare-studio build",
+    "test:transparency": "vitest run packages/sovereign-transparency/src"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "devDependencies": {
+    "vitest": "^3.2.4"
+  }
+}

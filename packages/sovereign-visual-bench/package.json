@@ -1,0 +1,19 @@
+{
+  "name": "@sovereign3d/visual-bench",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Benchmark scenes and visual evaluation helpers for Sovereign3D rendering work.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "three": "^0.183.2"
+  },
+  "devDependencies": {
+    "@types/three": "^0.183.0"
+  }
+}

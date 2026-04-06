@@ -1,0 +1,23 @@
+{
+  "name": "@sovereign3d/compare-studio",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Interactive comparison studio for inspecting Sovereign3D rendering experiments against a three.js baseline.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@sovereign3d/sovereign-transparency": "workspace:*",
+    "@sovereign3d/visual-bench": "workspace:*",
+    "three": "^0.183.2"
+  },
+  "devDependencies": {
+    "@types/three": "^0.183.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.0.3"
+  }
+}

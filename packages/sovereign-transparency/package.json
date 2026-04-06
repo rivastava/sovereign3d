@@ -1,0 +1,19 @@
+{
+  "name": "@sovereign3d/sovereign-transparency",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Experimental real-time transparency and glass rendering package for Sovereign3D.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "three": "^0.183.2"
+  },
+  "devDependencies": {
+    "@types/three": "^0.183.0"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "useDefineForClassFields": true,
+    "module": "ESNext",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "skipLibCheck": true,
+    "moduleResolution": "Bundler",
+    "baseUrl": ".",
+    "paths": {
+      "@sovereign3d/visual-bench": ["../../packages/sovereign-visual-bench/src/index.ts"],
+      "@sovereign3d/sovereign-transparency": ["../../packages/sovereign-transparency/src/index.ts"]
+    },
+    "allowImportingTsExtensions": false,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true,
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "types": ["vite/client"]
+  },
+  "include": [
+    "src",
+    "../../packages/sovereign-visual-bench/src/**/*.ts",
+    "../../packages/sovereign-transparency/src/**/*.ts"
+  ]
+}
